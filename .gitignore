@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+
+# Build / cache
+dist/
+*.tsbuildinfo
+.tsbuildinfo
+
+# Test coverage
+coverage/
+*.lcov
+.nyc_output/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+.pnpm-debug.log*
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# Editor / OS
+.DS_Store
+.vscode/*
+!.vscode/settings.json
+!.vscode/launch.json
+.idea/
+
+# Packed output
+*.tgz

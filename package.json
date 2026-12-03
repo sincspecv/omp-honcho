@@ -1,0 +1,48 @@
+{
+  "name": "omp-honcho",
+  "version": "1.0.0",
+  "description": "Honcho persistent memory extension for the omp coding agent (port of @honcho-ai/pi-honcho)",
+  "keywords": [
+    "honcho",
+    "memory",
+    "omp-extension"
+  ],
+  "homepage": "https://github.com/plastic-labs/pi-honcho#readme",
+  "license": "MIT",
+  "author": "Plastic Labs <hello@plasticlabs.ai> (https://plasticlabs.ai)",
+  "type": "module",
+  "files": [
+    "extensions",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "@honcho-ai/harness-plugin-core": "^0.1.1",
+    "@honcho-ai/sdk": "^2.5.1"
+  },
+  "devDependencies": {
+    "@oh-my-pi/pi-coding-agent": "19.4.1",
+    "@oh-my-pi/pi-tui": "19.4.1",
+    "@types/node": "^22.19.0",
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.1"
+  },
+  "peerDependencies": {
+    "@oh-my-pi/pi-coding-agent": "*",
+    "@oh-my-pi/pi-tui": "*"
+  },
+  "engines": {
+    "node": ">=22.19"
+  },
+  "omp": {
+    "extensions": [
+      "./extensions/index.ts"
+    ]
+  }
+}
