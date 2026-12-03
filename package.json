@@ -1,6 +1,6 @@
 {
   "name": "omp-honcho",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Honcho persistent memory extension for the omp coding agent (port of @honcho-ai/pi-honcho)",
   "keywords": [
     "honcho",
